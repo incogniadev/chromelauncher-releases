@@ -1,396 +1,396 @@
 {
-    "sourceCommit":  "2cb00aee11027e162c9735d5c06aabc1a210ae46",
+    "sourceCommit":  "3dc0b061aa94ca64d36197bf5f9eba1ffce06b24",
     "mandatory":  false,
     "packages":  {
                      "Durango":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Durango.zip",
-                                     "sha256":  "16fc6fc313a8e48ee0810f0900dc49aeab7705559a516f4531d9e484fa5659cc",
-                                     "size":  1253051
+                                     "sha256":  "792b0ea8875e0f227a9c741da08d97560882ae728d0b208781b08c5b903ac576",
+                                     "size":  1253054
                                  },
                      "Ecatepec":  {
                                       "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Ecatepec.zip",
-                                      "sha256":  "7dfc19c2178b00e2fe55e51fecdf2b17312f9699e71099258799e0741fc0739b",
+                                      "sha256":  "6cf904c414ff0ff43a309c0bedb66a429f483f66acd5f4be3d3f060a08eb3749",
                                       "size":  313282
                                   },
                      "Yucatan":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Yucatan.zip",
-                                     "sha256":  "ff69477f4f2b91e2e6619581b73243880e5ed9283947213c070200aaac61459f",
-                                     "size":  1253014
+                                     "sha256":  "ec48648df94629afb1736166c4b89e5ade02f6747acf4f3f5433110f451824a2",
+                                     "size":  1253016
                                  },
                      "Acapulco":  {
                                       "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Acapulco.zip",
-                                      "sha256":  "33bd93659d2c29dbe95afebb1b89bc620086eaf5ffd637e93c929f92028f91ef",
+                                      "sha256":  "d0cece37a3e7433099d17f72e83b8aedcd44c6e5bf2e32d72ea90bdda84c5e89",
                                       "size":  626548
                                   },
                      "Tamaulipas":  {
                                         "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tamaulipas.zip",
-                                        "sha256":  "e923464473150568f76c2f2332bae3e00106072d6d48e067f31a863a1ecb7d6a",
-                                        "size":  1566309
+                                        "sha256":  "3ab88de0ad3db70a6dea51367fead5f7ce6d92f1af521d54dc4a166666af40f1",
+                                        "size":  1566307
                                     },
                      "Sinaloa":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Sinaloa.zip",
-                                     "sha256":  "087556a34de7f96de344c52da4736ccf09b3536e18bf66abcf1c235893750024",
+                                     "sha256":  "a3f7219041a3e765a8868e7d6f507c03e8bcd01c33a91c27bffd5bf3224539c0",
                                      "size":  939797
                                  },
                      "K1":  {
                                 "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-K1.zip",
-                                "sha256":  "d28b0bc8b69da4c4cefbb9b963049ae62df0b0d930418b7b7b12ff7d26209e0f",
+                                "sha256":  "b04f1aad20f9a6f890d8bdf11359b5e2c3de00436c5bb6bae89f2a9128544239",
                                 "size":  313235
                             },
                      "Jalisco":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Jalisco.zip",
-                                     "sha256":  "feeeb65e31d3e505017402dc134bad61efe9a91ba485b5d422fa3946700c3366",
+                                     "sha256":  "aeb3b92bf4dd78e7552d0e66c4bccb7d4a2646618df8bf533dda3e1185549de6",
                                      "size":  313271
                                  },
                      "Nayarit":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Nayarit.zip",
-                                     "sha256":  "81500c0cd87369bebf941c5aef4e2bc5ac2bb8f0924916338b8de5ffb1bea982",
-                                     "size":  1566287
+                                     "sha256":  "c894d1112e05a8b6f58179a08b8b330f9155813a2e1652e10006b6f28d09cfaf",
+                                     "size":  1566283
                                  },
                      "Puebla":  {
                                     "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Puebla.zip",
-                                    "sha256":  "8493dc7585a5506ede09b5f140f1ea0caa0050908a181b06404a113d2ca728fb",
-                                    "size":  3759124
+                                    "sha256":  "b34fbd2b39f360589f94db46265ef97e03dfba53a468fcb5e2ee8df557107088",
+                                    "size":  3759120
                                 },
                      "Chiapas":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Chiapas.zip",
-                                     "sha256":  "b348d6522870a4062485954a1712ce433009723da7c25425ec6705747d623e5b",
-                                     "size":  3759074
+                                     "sha256":  "f188323204104a31f769d36040dae592bffa4db796a0f0526fc97f36bad4f2e8",
+                                     "size":  3759071
                                  },
                      "Peru":  {
                                   "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Peru.zip",
-                                  "sha256":  "3eac1693c32f72fe3b33a2127975b40b7903df3ebf39b485cabbcac36f15dd25",
-                                  "size":  626497
+                                  "sha256":  "729ba4521e94a6d338c09bfec2cd7ef50101a2723e6a86117a7d13dd1416f29f",
+                                  "size":  626496
                               },
                      "Michoacan":  {
                                        "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Michoacan.zip",
-                                       "sha256":  "b4660e57062037d7d86c162e9fad076ff472ef6ca51f2bbf0fec24daea039472",
-                                       "size":  3759130
+                                       "sha256":  "548db3fa5426566d58313b35c8ee4c89c8a3402ee2c4e708edefa82d8ea8a84b",
+                                       "size":  3759128
                                    }
                  },
     "downloads":  {
                       "Tuxtla-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tuxtla-PROD.exe",
-                                          "sha256":  "0cf86f480fa720f3a51f0441138118edd6525799991f6837eada8414f699a6eb",
+                                          "sha256":  "6ec782acabff69bf7f25b1128aad8d4bc831dae8f48386dd42a8d34eb7d23e0c",
                                           "size":  743936
                                       },
                       "Xicotepec-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Xicotepec-PROD.exe",
-                                             "sha256":  "5849ea319c03bb205611404f2cdc24ddf70f3ce0cd70a97af3b447fb2e2939e7",
+                                             "sha256":  "ccd6bfa51be8b2b0cc5db42ca233f7091024116d841d03e914e034b04e296698",
                                              "size":  743936
                                          },
                       "Mochis-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Mochis-PROD.exe",
-                                          "sha256":  "d686b9210634d17af2197ffcfcff3dbbda43e0fc31912178c88a084bebfb559f",
+                                          "sha256":  "fd01f5e494f55bb409c4ecdc65e8b9113eb62a7d4df5882a9e1e9db6d32a3163",
                                           "size":  743936
                                       },
                       "Uruapan-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Uruapan-PROD.exe",
-                                           "sha256":  "49306ce2a719fffe3aa4fee7536ae89e2f7a15bc4fb571ff539925c95ac86826",
+                                           "sha256":  "5e659ab434b90d4f7450ea51b75ddae8979cd2a5e7eba635383f757265ddf22a",
                                            "size":  743936
                                        },
                       "ICA-PROD":  {
                                        "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-ICA-PROD.exe",
-                                       "sha256":  "5858085835d7f7cf0644028631be5a4f27327c5308c955f8b58af0c0ab84e2af",
+                                       "sha256":  "4b9186960a7f77481526dcab0107676c4e99d61e082bf542aabb836216252aea",
                                        "size":  743936
                                    },
                       "Tapachula-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tapachula-PROD.exe",
-                                             "sha256":  "082ae853005f86f7545abd186ba4d769a7f61d275a4f2f09f2850415f4950902",
+                                             "sha256":  "e01bb94af019c42d30c4693d13fa452487357dccc8b2c9f7652635cec2f8ba15",
                                              "size":  743936
                                          },
                       "Tepic-PROD":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tepic-PROD.exe",
-                                         "sha256":  "fda56b02ef51a556486be4251fec4f6ba2ae08d176f034173df05757478a8b66",
+                                         "sha256":  "5c3dbe19bd513513805fc288178904495551710fcc2412c96568940988c5493b",
                                          "size":  743936
                                      },
                       "Zitacuaro-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Zitacuaro-PROD.exe",
-                                             "sha256":  "ad6a0b8d6902e9356d74e284ef55be12513e41f8e003ffa6b878acdb5fc00d6d",
+                                             "sha256":  "055fd3832e3eddb26bd17fe4b670bba2ca9a10bef4cc12f99423f8ba9ce4c8b9",
                                              "size":  743936
                                          },
                       "Reynosa-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Reynosa-PROD.exe",
-                                           "sha256":  "6ddd9afecd111aa2e3338b4253751948cba56070f88337ff4c574963d6fa10f8",
+                                           "sha256":  "961a1d4d11c99157dc5ae8ef4d24fd52a9a923647cdc292fa68a8e6205cbd284",
                                            "size":  743936
                                        },
                       "Cintalapa-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Cintalapa-PROD.exe",
-                                             "sha256":  "06258eaf8f7dce2c598139f489d0b768e416c693f912e68e773098966bd97161",
+                                             "sha256":  "3f9ee24c4798067ff2e96abd8130eee56e80331d078fb2e007868c183ea5d95b",
                                              "size":  743936
                                          },
                       "Huetamo-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Huetamo-PROD.exe",
-                                           "sha256":  "070263c886167a0f0ea32abd763d609f7bff6f2d210a41ab3b86944e1e989010",
+                                           "sha256":  "c02f65c96d3b488e1072ef9b1e3b32024903bafaf0e1efa8e8084408365456d9",
                                            "size":  743936
                                        },
                       "ICA-QA":  {
                                      "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-ICA-QA.exe",
-                                     "sha256":  "2f147e6421a31ae385c58fa86766b66fb7ae482b7ad591a1fddeb4b378013873",
+                                     "sha256":  "d4597663a3c5960303c8d56c302f0b36888a3b9fe67e1e709f71020f42d9ee84",
                                      "size":  743936
                                  },
                       "Bahia-PROD":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Bahia-PROD.exe",
-                                         "sha256":  "36e86b9ed18c7decf69de5f76ef6e1e0ec396d216693dd9a35dddc6f4a525807",
+                                         "sha256":  "e37d055ff5a508df0180d02dadfbf41c99d69568777069b7dec4e411b7e7501d",
                                          "size":  743936
                                      },
                       "Izucar-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Izucar-PROD.exe",
-                                          "sha256":  "d646ffa7c9b57d677e214f537f4ff234885a856c95969e82ec2f01a6f14d4f71",
+                                          "sha256":  "767bf86779526b576e6427e31bed01b0da9fd971394001ce30189d23aa459917",
                                           "size":  743936
                                       },
                       "Ocosingo-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Ocosingo-PROD.exe",
-                                            "sha256":  "09e34b2d864da037bf3cdf963e9b867b17e32e0c54a76437de7ef6509a574139",
+                                            "sha256":  "bf58f3b6db6902c6b40dd2ef662829c8ec98e338db08bbc785a61dcc04d6bac8",
                                             "size":  743936
                                         },
                       "Zamora-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Zamora-PROD.exe",
-                                          "sha256":  "80e017012d6e606c8146f0d0bf64f1ff3118628767a1aed4e855939f6c6b3991",
+                                          "sha256":  "728cdf7a2dcb05b32466b428d2582d224adde8fff38975df7a251ad628dc5ab1",
                                           "size":  743936
                                       },
                       "LaPiedad-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-LaPiedad-PROD.exe",
-                                            "sha256":  "649755e5f999afaf2a88d945fcaab94ca52134a8d7f3d3fb1629d14a993ba37d",
+                                            "sha256":  "18be8ec596ad5241da0f27198997c938f58d61d899430de04c2341dea153ce68",
                                             "size":  743936
                                         },
                       "Patzcuaro-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Patzcuaro-PROD.exe",
-                                             "sha256":  "b22b3532514c42beba395a8b54e714a16e2105a76a5921f205bd7ffbc0592da7",
+                                             "sha256":  "2228868653ee1f29c5448ab88aecb8af7095eb303f2fccf0e75736775f51ef10",
                                              "size":  743936
                                          },
                       "Apatzingan-PROD":  {
                                               "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Apatzingan-PROD.exe",
-                                              "sha256":  "1956de84fe2e85fd4048b1d8101da76663e425521c846d88e06a84fd319c8182",
+                                              "sha256":  "02aada2b54401ceeef0d0743ff530f7d55ec8fbd964ff2bb759992e82f8f2798",
                                               "size":  743936
                                           },
                       "Cuapiaxtla-PROD":  {
                                               "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Cuapiaxtla-PROD.exe",
-                                              "sha256":  "a20cb415405dcbc89e3d6a981f5454179e391f9c1c639576645030c2bbbfc191",
+                                              "sha256":  "ca26e8a0435d0b1df749104cf6cb2042e0b684fe9852f0a942958d084c99c520",
                                               "size":  743936
                                           },
                       "Teziutlan-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Teziutlan-PROD.exe",
-                                             "sha256":  "8a235fe5e3725ce89d026f145ff03614df309e4e6e62f6dcceaf310c7a56d434",
+                                             "sha256":  "6990abf14fa68df0651b9f27c9cbdf35dc6101dff3fd31a5fc1402c261067590",
                                              "size":  743936
                                          },
                       "Laredo-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Laredo-PROD.exe",
-                                          "sha256":  "fdcb9c11db41e7fe41e59e5a3505e6f976314405df731f742ff85ef7770c5a87",
+                                          "sha256":  "4a4603575b43e09358dbb1c985c14fe426fef49ea89d5fbced12f885b019f1d9",
                                           "size":  743936
                                       },
                       "Culiacan-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Culiacan-PROD.exe",
-                                            "sha256":  "f9fe59025412b1449f2e4627efff34852fa13933f00b140ebe7421fa8f1fea55",
+                                            "sha256":  "532ad1b3d3d190defb0afa7e548731d6f24ae7a5a0fa68f52a79a10e3237412f",
                                             "size":  743936
                                         },
                       "Zacatlan-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Zacatlan-PROD.exe",
-                                            "sha256":  "b0d3139b7e7e01c5783609d1669a4ce7c30b497b07f8be6d503e7afe17f56857",
+                                            "sha256":  "8c903de2eb342f0cc912d2cef51028c2281c2d480fa3ea12157cefb34fec110f",
                                             "size":  743936
                                         },
                       "Acaponeta-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Acaponeta-PROD.exe",
-                                             "sha256":  "c8d498e41ed13b6b57c3c2e5aa9d6bde7c9f65ba8e36a03ab0e00da40981c2c8",
+                                             "sha256":  "b20b28185f37a068a638cd7e0996e99ba661acc44f42e49d67a5b9fd97b742d9",
                                              "size":  743936
                                          },
                       "Palenque-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Palenque-PROD.exe",
-                                            "sha256":  "7e92f0f6a4e96b2be6d652f8dc8fa9230de15b2fff2b10f5abca2fc01b74ab6f",
+                                            "sha256":  "200dce767c20bdd193ed01fcfd5f01ac6a15545c189b995d3b63e969bbd06ff3",
                                             "size":  743936
                                         },
                       "Umipol-QA":  {
                                         "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Umipol-QA.exe",
-                                        "sha256":  "e6b414580bb6fa831607e5ffe3d234c74acde32368bf9f0fd0a598050515afd9",
+                                        "sha256":  "52dd0f58585e777fa55b27c55fc20b63448d85660d9593da9dcfb61d643aba82",
                                         "size":  743936
                                     },
                       "Ecatepec-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Ecatepec-PROD.exe",
-                                            "sha256":  "c780effdff26e218154bb3be3545b95925fa13afdaac3caf61cc59c6ce2d89e3",
+                                            "sha256":  "ea17a5434e4d2cd6163ae860e693955939a70d7b04c894c8da8afe418dc502bb",
                                             "size":  743936
                                         },
                       "K1-PROD":  {
                                       "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-K1-PROD.exe",
-                                      "sha256":  "08e75e350e072494e59bc3a7d538fbc41f75cc540aec4ccb07ef7af878c0ffe2",
+                                      "sha256":  "14e81c60550a4309845e9983fc2309cce749ba2cc66007c03ef772960eed708c",
                                       "size":  743936
                                   },
                       "Tepic-QA":  {
                                        "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tepic-QA.exe",
-                                       "sha256":  "00354b769c842d8e45dd0c8ce59be6c3d9e543dfe7fe19f7e8cc98de961525e7",
+                                       "sha256":  "a86fda132eac3b40b688a12a5748f9de78c06f5819d0c787f670b36f825206db",
                                        "size":  743936
                                    },
                       "Tehuacan-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tehuacan-PROD.exe",
-                                            "sha256":  "6aa4626fb6be859dc5023f63e104d311d5584fe8102ac885539a871b6a2cb47c",
+                                            "sha256":  "bb38e50d07dff06fc06a0ee1a6ce4e4fa9986716ae10d01ff3d17b2d0298a694",
                                             "size":  743936
                                         },
                       "Mazatlan-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Mazatlan-PROD.exe",
-                                            "sha256":  "cf24c4c1648189ff897557a1fffb342d5d7bc10a2a44ccb8a94fd2f333e80127",
+                                            "sha256":  "10d2a59da8169dfecfa0ec39b793e631635c83e81d46cc45b1aed2f9bc99d725",
                                             "size":  743936
                                         },
                       "Chiapas-DEV":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Chiapas-DEV.exe",
-                                          "sha256":  "a2c3f4a7222dd29b7caeec64e2d72a5f6785569a27a71a99bfae59edb02f3b85",
+                                          "sha256":  "1888815c98a7cd1a1f625c6477228c024d68ede3ffaadcfb0399a53ca697d25a",
                                           "size":  743936
                                       },
                       "Umipol-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Umipol-PROD.exe",
-                                          "sha256":  "873c161c222036c2df5c2611a568b5bfab4243dbfb12fccaac56056315880810",
+                                          "sha256":  "4f6d0f0cdd6339888b03c755db8149e9837c76139560fdfa8ba39360bc3395e4",
                                           "size":  743936
                                       },
                       "Villaflores-PROD":  {
                                                "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Villaflores-PROD.exe",
-                                               "sha256":  "e2ba3656f6db9b2860f7934b7af32c12f6d82c1c2cad16fbc03a451b34e787d8",
+                                               "sha256":  "484012a1ffc0ad395ab6544643092e531ecbd218b5ed34fac5b58a8cd667df99",
                                                "size":  743936
                                            },
                       "Libres-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Libres-PROD.exe",
-                                          "sha256":  "b9852ab95e7193bdd10a03a5255f9c99425656c240f88a9a17836213ffefce45",
+                                          "sha256":  "dd4003205b93727fe8e74268de9cbfc04ce5f280a689dcae55b0c30cefe9eba4",
                                           "size":  743936
                                       },
                       "Tonala-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tonala-PROD.exe",
-                                          "sha256":  "0db62792f5f8af9bbdead0b2879c949d31de7b0b0eccb606d630b109f6ebc1d8",
+                                          "sha256":  "beca2e57aa51d3e65ea040b7fe09ba8f0ca314daec7caa6e714b0dc9290b6e6e",
                                           "size":  743936
                                       },
                       "Reforma-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Reforma-PROD.exe",
-                                           "sha256":  "935fc8ee78ee4369049bdc7993fdcc695f5e2d0cd01817569d860dadaddb4a00",
+                                           "sha256":  "e3d75a785986cd438f396b57bce5ac904fed294998c51ba4c4965f569f7b71ed",
                                            "size":  743936
                                        },
                       "Ixtlan-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Ixtlan-PROD.exe",
-                                          "sha256":  "f7e973ecd85e5f5cce0a1443efb38422a1f3ab6845b273d2484d980aafb1b11f",
+                                          "sha256":  "ddd3791cfd3e7d7035e5bc085f5018e9af37355506a7b075f37c7ae56bc9dc75",
                                           "size":  743936
                                       },
                       "Acapulco-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Acapulco-PROD.exe",
-                                            "sha256":  "bacea5a58a195e8e496a11d457eecb2486a4cbe9d5533405bc5ac4067cfbee89",
+                                            "sha256":  "b6ab396a131a3a445dcdabd8a4fd73e1793587915d3cda401b92a60ef9e959f9",
                                             "size":  743936
                                         },
                       "Huauchinango-PROD":  {
                                                 "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Huauchinango-PROD.exe",
-                                                "sha256":  "8d94be6d4bbc535f3c6a8d62f4e572ff59e069b55de9f817051cd02ec6b17f93",
+                                                "sha256":  "a6ea9fff04bacd3ab28d7bfb3a7e6a816bd6e17accd7edf53f77defb89421585",
                                                 "size":  743936
                                             },
                       "Gomez-PROD":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Gomez-PROD.exe",
-                                         "sha256":  "a81e2f085dbf9d72309df63ae71140e70e42c0768746e5872d77f8c7f9852f44",
+                                         "sha256":  "b81a4f25e597a63c1ad6ff9a0b1b179ec9b2421edf0b0cc36e40182de16c21df",
                                          "size":  743936
                                      },
                       "Coalcoman-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Coalcoman-PROD.exe",
-                                             "sha256":  "cae67f4aca007f53f47899ee800bfcdaf2d2a6c472d4f7349e2e465bdb5c0ec8",
+                                             "sha256":  "4a6a04d4a05c892d08de92bdd1600c22dda378229b365ef0ac8e1ce69b6008ca",
                                              "size":  743936
                                          },
                       "Jalisco-PRE":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Jalisco-PRE.exe",
-                                          "sha256":  "55fe706a684a5ba0d6411c25f9e0ab4ff6a959544ef868e7401514236c971672",
+                                          "sha256":  "0c414be3a5db75992e04cfddd9906e4ab14a1718224c5fd22c674d62d477e177",
                                           "size":  743936
                                       },
                       "Huejotzingo-PROD":  {
                                                "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Huejotzingo-PROD.exe",
-                                               "sha256":  "7c6d015c9720b70627931a9ecf8079bb05b1d5929c0d8094690aef0415f8e63a",
+                                               "sha256":  "326687497dc4f95ee27617485516830c57fdceba68b9ee7f1c4bc86ba05989a5",
                                                "size":  743936
                                            },
                       "Yucatan-PRE":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Yucatan-PRE.exe",
-                                          "sha256":  "3bcd73693c82923c480c2437e6f98d2c3b7e04df65f0fc2b607bf565434b0526",
+                                          "sha256":  "b5414c16a0e0e3fe52b5a11d92a321258e98e8a10ab55a5ddc19bbf96b6416ab",
                                           "size":  743936
                                       },
                       "Palmar-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Palmar-PROD.exe",
-                                          "sha256":  "3c5a1b86d13112e425cacccd1dc41ed35cfb7d5bd5645069331851e2d504e39e",
+                                          "sha256":  "83f38a9f754cebf47399c1f5861f7dc465cd8a207357f7f895b0f9ce1219d5dd",
                                           "size":  743936
                                       },
                       "Victoria-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Victoria-PROD.exe",
-                                            "sha256":  "f3738bf910b2f4cb058063572031f412b080cd3853191a412cf1adfcc15c4bc5",
+                                            "sha256":  "57c0a78b78a6198fcb53b3d00b7d52a9003f9109a961775ede12b4dd0e75f4fc",
                                             "size":  743936
                                         },
                       "Jiquilpan-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Jiquilpan-PROD.exe",
-                                             "sha256":  "04d30dff5649c01a69f8017379160ee0952c877334a97efe49d458e72c8ffa53",
+                                             "sha256":  "844c2b06c21b349f3512485e2a935e82d48f1ed24be2a756b1b27588cb7ef36e",
                                              "size":  743936
                                          },
                       "Yucatan-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Yucatan-PROD.exe",
-                                           "sha256":  "40f13cb41ed513e7feac2b3c26cd285e351047b762e18a632269bed02e33a426",
+                                           "sha256":  "bcda22a9d932c83da8145e024c024833834e9faf0bd9ccc4d42e3d179a43ef22",
                                            "size":  743936
                                        },
                       "Comitan-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Comitan-PROD.exe",
-                                           "sha256":  "ca4b538af998f0ba9b34e2ee2f6ca74a81527dd09eb854c47af90daa11e0a76c",
+                                           "sha256":  "c62627e8f19ab4729623318bcf5b44c6661b122c7fe4aa4308b490c89f5a2cd7",
                                            "size":  743936
                                        },
                       "Atlixco-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Atlixco-PROD.exe",
-                                           "sha256":  "1c3e91861909e27beacea141d440f652ca34757dc7f759443083ac0ba21616ef",
+                                           "sha256":  "63c5b98b887b6c557db79baa044aaaf602cec15bc607f975aed46e6852c8a3d0",
                                            "size":  743936
                                        },
                       "Durango-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Durango-PROD.exe",
-                                           "sha256":  "998c5e44c508a645828078a0376f74d47f9d45f77d3aed37b95258bf0869d3a9",
+                                           "sha256":  "451e61a3f3f6b2d39b0bd6b31c215d2607341f53c5a38d5ffddb3984e1c322be",
                                            "size":  743936
                                        },
                       "Acapulco-DEV":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Acapulco-DEV.exe",
-                                           "sha256":  "815eaff371d9f75ff468b9a83bb97d1894448855be22c9aa995f33f065d552fe",
+                                           "sha256":  "0c45a6d851b5c2268b0db35e8b32a18fe6fc441552a1b53229aac82870de76c8",
                                            "size":  743936
                                        },
                       "Puebla-PROD":  {
                                           "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Puebla-PROD.exe",
-                                          "sha256":  "60aaa9c3e75ab1bb8fab1591b467a5cc9bd8262f55d1380bc2df3fdf031e15d2",
+                                          "sha256":  "afa267eb30776339fff98d44795a6143329adfca258b5bdac5530b2c0e7c0f4e",
                                           "size":  743936
                                       },
                       "Cardenas-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Cardenas-PROD.exe",
-                                            "sha256":  "44f2b1934bbc21054ea24d51201c7e383ffea6166f6abc792e0d7b59d687d6a6",
+                                            "sha256":  "204becc8b56eba27361ed22d923875c2ab1fa5d15b83c0d5a7e868119f1d5868",
                                             "size":  743936
                                         },
                       "Morelia-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Morelia-PROD.exe",
-                                           "sha256":  "1c8fd7541831a96c65a664f83226d44e9d1a147e024ea0f9e08c7417379f57d1",
+                                           "sha256":  "7cfb52d774e6a701fc2bed85244138de05a1075894cd8008595cb2355acd92aa",
                                            "size":  743936
                                        },
                       "Salto-PROD":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Salto-PROD.exe",
-                                         "sha256":  "56d71faf4c775d67b5315a7d4c2921146ec8bd0b97c51dabd3c58acddbc588fa",
+                                         "sha256":  "20ecff4b3b2879f83fda95a552125efa9bebc71a4b5bafe76579cf20f38290c0",
                                          "size":  743936
                                      },
                       "Mante-PROD":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Mante-PROD.exe",
-                                         "sha256":  "9bc6c652464d780214c7d61885f0122c32be09b32cd4e33f207bcc08654ab2e2",
+                                         "sha256":  "cfb991f7d7cbf1e3e00ab5988ae5c84dec5a7f1620613cafa0e6a9ee136914a0",
                                          "size":  743936
                                      },
                       "Tampico-PROD":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Tampico-PROD.exe",
-                                           "sha256":  "8f198ea9cc8789414f58ea0c2d399ae1ada9bee5c57e70dcf722881bafdf12c7",
+                                           "sha256":  "f055453ad73cae817b3cd6ed6bfceddd029e3ade616e97d44260e65dda2b1f0f",
                                            "size":  743936
                                        },
                       "Michoacan-QA":  {
                                            "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Michoacan-QA.exe",
-                                           "sha256":  "733c53155721a27221d40a788dfb760726ff5f01764c314a97a13a39cea681ce",
+                                           "sha256":  "cd36677b799f7d31f8b7ff7c660c6c0834b08790f1144fc1af2ebf45b47ed19d",
                                            "size":  743936
                                        },
                       "Chiapas-QA":  {
                                          "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Chiapas-QA.exe",
-                                         "sha256":  "74b5ce7c25e15cfbdfaa8b2d12665d747d3bfae49ce94a674d839c1813430b81",
+                                         "sha256":  "7b8ddb1acc565137c8642279992ef3cbb125197aadff439ce3b096f50766f0bd",
                                          "size":  743936
                                      },
                       "Santiago-PROD":  {
                                             "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Santiago-PROD.exe",
-                                            "sha256":  "42d1967b2184345be7f1af7d26f5ac04acb719756270b31631bde9b8cd654e39",
+                                            "sha256":  "c5962e12b5d82d1c21f8b463b069b331e26448057776edbe3d5fa8baf7d68391",
                                             "size":  743936
                                         },
                       "Cristobal-PROD":  {
                                              "url":  "https://github.com/incogniadev/chromelauncher-releases/releases/download/v160/ChromeLauncher-160-Cristobal-PROD.exe",
-                                             "sha256":  "a8947c4b24bcec4c250c7e1c9a9b31d91586067ae62438ea942d729681389fd1",
+                                             "sha256":  "4a6cdfe7526ca89d910e854ac15ce112975c18c0a20d7bebc3c1e2795e41b660",
                                              "size":  743936
                                          }
                   },
-    "releaseDate":  "2026-12-25T01:19:59Z",
+    "releaseDate":  "2026-12-25T02:16:36Z",
     "latestVersion":  160,
     "stats":  {
                   "binaryCount":  64,
